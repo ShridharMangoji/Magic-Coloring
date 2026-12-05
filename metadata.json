@@ -1,0 +1,6 @@
+{
+  "name": "Magic Coloring",
+  "description": "Color It. Bring It to Life! A magical digital coloring book, drawing studio, color mixing lab, and interactive animation playground for kids aged 3-10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

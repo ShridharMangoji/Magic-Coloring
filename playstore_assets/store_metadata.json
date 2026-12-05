@@ -1,0 +1,28 @@
+{
+  "applicationId": "com.shritechkit.magiccoloring",
+  "title": "Magic Coloring",
+  "shortDescription": "Color 1,070 named sketches, paint freely, and watch your artwork come alive.",
+  "category": "ART_AND_DESIGN",
+  "tags": ["Coloring", "Drawing", "Kids", "Creativity", "Offline"],
+  "targetAges": ["3-5", "6-8", "9-10"],
+  "containsAds": false,
+  "dataCollected": false,
+  "versionName": "1.0",
+  "versionCode": 1,
+  "releaseNotes": "Welcome to Magic Coloring v1.0! Explore 1,070 named coloring sketches across 12 worlds, zero-leak tap-to-fill coloring, 9 creative brushes, Sticker Studio, Bring It to Life animations, Color Mixing Lab, Daily Creative Challenges, private local Gallery with PNG export & printing, and a math-gated Parent Zone.",
+  "assets": {
+    "appIcon": "graphics/app_icon_512x512.png",
+    "featureGraphic": "graphics/feature_graphic_1024x500.png",
+    "phoneScreenshots": [
+      "graphics/phone_screenshot_1_welcome.png",
+      "graphics/phone_screenshot_2_worlds.png",
+      "graphics/phone_screenshot_3_animate.png",
+      "graphics/phone_screenshot_4_studio.png",
+      "graphics/phone_screenshot_5_safe.png"
+    ],
+    "tabletScreenshots": [
+      "graphics/tablet_screenshot_1_worlds.png",
+      "graphics/tablet_screenshot_2_magic.png"
+    ]
+  }
+}

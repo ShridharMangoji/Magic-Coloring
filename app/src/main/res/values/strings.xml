@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Magic Coloring</string>
+    <string name="tagline">Color It. Bring It to Life!</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_books">Books</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_parents">Parents</string>
+    <string name="greeting_artist">Hello, Little Artist!</string>
+    <string name="hero_title">Let\'s Make Magic!</string>
+    <string name="hero_subtitle">Color your favorite world.</string>
+    <string name="cta_start_coloring">START COLORING</string>
+    <string name="cta_bring_to_life">BRING IT TO LIFE ✨</string>
+    <string name="celebration_message">Wow! You made something beautiful!</string>
+    <string name="offline_ready_badge">Offline Ready</string>
+</resources>
